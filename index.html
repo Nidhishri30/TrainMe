@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Driving School</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">  
+
+    <style>
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        /* CSS for moving admin button to the right side */
+        .main ul {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .main ul li:last-child {
+            margin-left: auto;
+        }
+
+        .main ul li {
+            display: inline-block;
+        }
+
+        .main ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 5px 20px;
+            border: 1px solid transparent;
+            transition: 0.5s ease;
+            display: block;
+        }
+
+        .main ul li a:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .main ul li.active a {
+            background-color: #fff;
+            color: #000;
+        }
+
+        @media screen and (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .main ul {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background-color: rgba(0, 0, 0, 0.9);
+                padding: 10px 0;
+                gap: 0;
+            }
+
+            .main ul.active {
+                display: flex;
+            }
+
+            .main ul li {
+                width: 100%;
+                text-align: center;
+            }
+
+            .main ul li a {
+                padding: 10px;
+                border-bottom: 1px solid #555;
+            }
+
+            .main ul li:last-child {
+                margin-left: 0;
+            }
+
+            .title h1 {
+                font-size: 48px;
+            }
+
+            .btn {
+                padding: 8px 15px;
+                font-size: 14px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .title h1 {
+                font-size: 32px;
+            }
+
+            .btn {
+                padding: 6px 12px;
+                font-size: 12px;
+            }
+
+            .logo img {
+                width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="main">
+            <div class="logo">
+                <img src="logo2.png" alt="Logo">
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle"><i class="fa fa-bars"></i></button>
+
+            <ul id="navMenu">
+                <li class="active"><a href="#"><i class="fa fa-home"></i> Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="packages.html">Our package</a></li>
+                <li><a href="enroll.php">Enrollments</a></li>
+                <li><a href="review.html">Rating and Review</a></li>
+                <li><a href="admin.php"><i class="fa fa-user"></i> Admin</a></li>
+                <li><a href="ins.php"><i class="fa fa-user"></i> Instructor</a></li>
+            </ul>
+        </div>
+        <div class="title">
+            <h1>Alpha Driving School</h1><br>
+        </div>
+        <br>
+        <div class="button">
+            <a href="enroll.php" class="btn">Enroll now</a>
+        </div>
+    </header>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
+
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Instructor Dashboard</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            background-color: #fff;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .column {
+            width: 48%;
+            float: left;
+            box-sizing: border-box;
+            padding: 10px;
+        }
+        h2 {
+            text-align: center;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="column">
+            <h2>Instructor 1</h2>
+            <button onclick="window.location.href='ins1student.php?instructor=1'">View Students</button>
+        </div>
+        <div class="column">
+            <h2>Instructor 2</h2>
+            <button onclick="window.location.href='ins2student.php?instructor=2'">View Students</button>
+        </div>
+    </div>
+</body>
+</html>

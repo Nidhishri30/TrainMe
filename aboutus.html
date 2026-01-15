@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Alpha Motor Driving School</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #dfe920;
+            text-align: center;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .header-content {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .back-btn {
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 14px;
+        }
+
+        .back-btn:hover {
+            background-color: #0056b3;
+        }
+
+        header h1, section h2 {
+            color: #970909;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: uppercase;
+            padding-bottom: 5px;
+        }
+
+        header h1 {
+            margin-bottom: 0;
+            border-bottom: 2px solid #2f4b67;
+            display: inline-block;
+        }
+
+        section, footer {
+            padding: 20px;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 24px;
+            position: relative;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        h2:after {
+            content: '';
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            margin-top: 10px;
+            border-bottom: 2px solid #2f4b67;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .bullet {
+            margin-left: 20px;
+        }
+
+        .bullet li:before {
+            content: "\2022";
+            color: #2f4b67;
+            font-size: 20px;
+            margin-right: 10px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .about {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 280px;
+            text-align: center;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+
+        .cta h2 {
+            margin-top: 0;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        @media screen and (max-width: 768px) {
+            header {
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .about-text, .about-image {
+                width: 100%;
+            }
+
+            h2:after {
+                max-width: 100%;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 15px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            header {
+                padding: 15px 10px;
+            }
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            .back-btn {
+                padding: 8px 12px;
+                font-size: 12px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .button {
+                padding: 8px 16px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn">← Back</a>
+        <div class="header-content">
+            <h1>Alpha Driving School</h1>
+        </div>
+    </header>
+
+    <section class="about">
+        <div class="about-text">
+            <h2>Who We Are</h2>
+            <p>We are a premier motor driving school committed to providing high-quality driving education and training to our students. With experienced instructors and state-of-the-art facilities, we strive to ensure that every student becomes a safe and confident driver on the road.</p>
+            <h2>Our Mission</h2>
+            <p>Our mission is to empower individuals with the knowledge, skills, and confidence to become responsible and safe drivers. We believe in fostering a positive learning environment that promotes respect, patience, and professionalism.</p>
+            <h2>Our Location</h2>
+            <p>2nd Floor, Gausiya Complex, Opposite Service Bus Stand, Surathkal, Mangaluru, Karnataka, 575014, India</p>
+            <h2>Why Choose Us</h2>
+            <ul class="bullet">
+                <li>Experienced and certified instructors</li>
+                <li>Modern and well-equipped training vehicles</li>
+                <li>Flexible scheduling options</li>
+                <li>Personalized instruction tailored to individual needs</li>
+                <li>Competitive pricing and convenient payment options</li>
+            </ul>
+        </div>
+        <div class="about-image">
+            <img src="about2.jpg" alt="Alpha Motor Driving School Image">
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Ready to Get Started?</h2>
+        <p>Sign up for driving lessons today and experience the convenience of our management system!</p>
+        <a href="enroll.php" class="button">Sign Up Now</a>
+    </section>
+
+    <footer>
+        <p>Have questions or need assistance? Contact us at +91 99456 20231 or  080501 01915.</p>
+    </footer>
+</body>
+</html>
+
+
+
